@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Dashboard - Thiruvengadu Temple</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Admin Dashboard</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="booking.html">Book Pooja</a>
+      <a href="mybookings.html">My Bookings</a>
+      <a href="admin.html">Admin</a>
+    </nav>
+  </header>
+
+  <section class="admin">
+    <h2>Add New Temple Event</h2>
+    <form>
+      <label>Event Name:</label>
+      <input type="text" required>
+
+      <label>Date:</label>
+      <input type="date" required>
+
+      <label>Time:</label>
+      <input type="time" required>
+
+      <button type="submit">Add Event</button>
+    </form>
+
+    <h2>Manage User Bookings</h2>
+    <table>
+      <tr><th>User</th><th>Pooja</th><th>Date</th><th>Status</th></tr>
+      <tr><td>Navitha</td><td>Ganapathi Homam</td><td>Nov 10</td><td>Confirmed</td></tr>
+    </table>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Thiruvengadu Temple</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Book a Pooja - Thiruvengadu Temple</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Book Your Pooja</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="booking.html">Book Pooja</a>
+      <a href="mybookings.html">My Bookings</a>
+      <a href="admin.html">Admin</a>
+    </nav>
+  </header>
+
+  <form class="booking-form">
+    <label>Pooja Type:</label>
+    <select required>
+      <option>Ganapathi Homam</option>
+      <option>Navagraha Pooja</option>
+      <option>Abishekam</option>
+      <option>Rahu-Kethu Pooja</option>
+    </select>
+
+    <label>Date:</label>
+    <input type="date" required>
+
+    <label>Time Slot:</label>
+    <select required>
+      <option>6:00 AM - 7:00 AM</option>
+      <option>7:00 AM - 8:00 AM</option>
+      <option>8:00 AM - 9:00 AM</option>
+    </select>
+
+    <label>Full Name:</label>
+    <input type="text" placeholder="Enter your name" required>
+
+    <label>Email:</label>
+    <input type="email" placeholder="Enter your email" required>
+
+    <button type="submit">Book Now</button>
+  </form>
+
+  <footer>
+    <p>&copy; 2025 Thiruvengadu Temple</p>
+  </footer>
+</body>
+</html>
